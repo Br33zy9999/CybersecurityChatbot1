@@ -1,0 +1,16 @@
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\Assets\greeting.wav
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\CybersecurityChatbot.exe
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\CybersecurityChatbot.deps.json
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\CybersecurityChatbot.runtimeconfig.json
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\CybersecurityChatbot.dll
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\bin\Debug\net10.0\CybersecurityChatbot.pdb
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.AssemblyInfoInputs.cache
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.AssemblyInfo.cs
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.csproj.CoreCompileInputs.cache
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.sourcelink.json
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.dll
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\refint\CybersecurityChatbot.dll
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.pdb
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\CybersecurityChatbot.genruntimeconfig.cache
+C:\Users\PVT\source\repos\CybersecurityChatbot\CybersecurityChatbot\obj\Debug\net10.0\ref\CybersecurityChatbot.dll
